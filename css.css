@@ -1,0 +1,480 @@
+/*GALLERY CSS START*/
+
+.slideshow-container {
+	max-width: 500px;
+	position: relative;
+	margin: auto;
+}
+
+/*Hide the images by default*/
+.mySlides {
+	display: none;
+}
+
+.mySlides img {
+	width: 100%;
+}
+
+/*FOR THE SECOND GALLERY*/
+
+.slideshow-container2 {
+	max-width: 500px;
+	position: relative;
+	margin: auto;
+}
+
+/*Hide the images by default*/
+.mySlides2 {
+	display: none;
+}
+
+.mySlides2 img {
+	width: 100%;
+}
+
+
+.slideshow-container3 {
+	max-width: 350px;
+	position: relative;
+	margin: auto;
+}
+
+/*Hide the images by default*/
+.mySlides3 {
+	display: none;
+}
+
+.mySlides3 img {
+	width: 100%;
+}
+
+.slideshow-container4 {
+	max-width: 500px;
+	position: relative;
+	margin: auto;
+}
+
+/*Hide the images by default*/
+.mySlides4 {
+	display: none;
+}
+
+.mySlides4 img {
+	width: 100%;
+}
+
+.slideshow-container4 {
+	max-width: 350px;
+	position: relative;
+	margin: auto;
+}
+
+.slideshow-container5 {
+	max-width: 350px;
+	position: relative;
+	margin: auto;
+}
+
+/*Hide the images by default*/
+.mySlides5 {
+	display: none;
+}
+
+.mySlides5 img {
+	width: 100%;
+}
+
+.slideshow-container6 {
+	max-width: 350px;
+	position: relative;
+	margin: auto;
+}
+
+/*Hide the images by default*/
+.mySlides6 {
+	display: none;
+}
+
+.mySlides6 img {
+	width: 100%;
+}
+/*Next and previous buttons*/
+
+.prev,
+.prev1,
+.next {
+	cursor: pointer;
+	position: absolute;
+	top: 50%;
+	width: 50%;
+	margin-top: -22px;
+	padding: 16px;
+	color: #e193a0;
+	font-weight: bold;
+	font-size: 18px;
+	border-radius: 0 3px 3px 0;
+	user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: -350px;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev{
+	left: -180px;
+}
+
+.prev1{
+	left: -108px;
+}
+
+/*GALLERY CSS END*/
+
+
+h1 {
+	font-family: "Nunito", sans-serif;
+	font-size: 70px;
+	padding-top: 20px;
+
+}
+
+h2 {
+	font-family: "Nunito", sans-serif;
+	font-size: 25px;
+	padding-left: 20px;
+	margin: auto 0;
+	padding-top: 10px;
+}
+
+h3 {
+	font-family: "Nunito", sans-serif;
+	font-size: 40px;
+	text-align: center;
+	color: #591f1f;
+	padding-top: 30px;
+}
+
+.topsec{
+		font-family: "Nunito", sans-serif;
+	font-size: 40px;
+	text-align: center;
+	color: #591f1f;
+	padding-top: 20px;
+}
+
+.seclinks{
+	text-decoration: none;
+	color: #591f1f;
+}
+
+.croatiadetails{
+	font-family: "Nunito", sans-serif;
+	padding-left: 20px;
+	font-size: 15px;
+	padding-right: 110px;
+	padding-bottom: 25px;
+}
+
+.traddetails{
+	font-family: "Nunito", sans-serif;
+	padding-left: 20px;
+	font-size: 15px;
+	padding-right: 110px;
+	padding-bottom: 25px;
+}	
+
+
+.intro{
+	font-family: "Nunito", sans-serif;
+	padding-right: 60px;
+	position: relative;
+}
+
+.navbar {
+	background-color: #591f1f;
+	width: 20%;
+	position: relative;
+	left: 75%;
+	padding-bottom: 10px;
+	top: 70px;
+}
+
+.nav-links {
+	font-family: "Nunito", sans-serif;
+	list-style: none;
+	display: flex;
+	justify-content: right;
+	align-items: center;
+	gap: 30px;
+	padding-right: 45px;
+	font-size: 25px;
+	padding-top: 40px;
+}
+
+.contactnav-links {
+	font-family: "Nunito", sans-serif;
+	list-style: none;
+	display: flex;
+	justify-content: right;
+	align-items: center;
+	gap: 55px;
+	padding-right: 45px;
+	font-size: 25px;
+	padding-top: 40px;
+}
+
+a {
+	text-decoration: none;
+	color: #e193a0;
+}
+
+.homebody {
+	background-image: url('./images/linkedinbannerSITE.jpg');
+	background-size: cover;
+}
+
+line {
+	stroke: #8aa851;
+	stroke-width: 3;
+}
+
+.star {
+	width: 275px;
+	height: 164px;
+	padding-left: 80px;
+	position: absolute;
+	top: 40px;
+}
+
+.home-grid {
+	width: 70%;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	margin-top: 100px;
+	background-color: white;
+	outline: 8px dashed #f1d364;
+}
+
+
+
+.illustrationpicture {
+	width: 343px;
+	height: 305;
+	padding-left: 90px;
+	padding-top: 50px;
+	padding-bottom: 50px;
+}
+
+.bottomstar {
+	width: 223px;
+	height: 429;
+	padding-left: 1100px;
+	padding-top: 30px;
+	padding-bottom: 30px;
+}
+
+
+.contact-grid {
+	width: 70%;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	background-color: white;
+}
+
+.contactbody {
+	background-image: url('./images/linkedinbannerSITEcontact.jpg');
+	background-size: cover;
+}
+
+.contactloop {
+	width: 200px;
+	height: 35px;
+	padding-left: 800px;
+	top: 78px;
+	position: absolute;
+}
+
+.contactillustrationpicture {
+	width: 343px;
+	height: 305;
+	padding-left: 50px;
+	padding-top: 30px;
+	padding-bottom: 30px;
+}
+
+.contactstar {
+	width: 160px;
+	height: 122px;
+	padding-left: 100px;
+	padding-bottom: 50px;
+	padding-top: 50px;
+}
+
+.linkedin{
+	width: 60px;
+	height: 60px;
+    position: absolute;
+    right: 580px;
+    top: 420px;
+}
+
+.instagram{
+	width: 60px;
+	height: 60px;
+  top: 420px;
+  position: absolute;
+}
+
+.worksbody {
+	background-color: #f1d364;
+
+}
+
+.port-title{
+	font-family: "Nunito", sans-serif;
+	font-size: 70px;
+	color: #591f1f;
+	position: absolute;
+	left: 580px;
+	bottom: 310px;
+}
+
+.portsections{
+	list-style: none;
+	justify-content: center;
+	align-items: center;
+	font-family: "Nunito", sans-serif;
+	background-color: white;
+	display: flex;
+	margin: 0 auto;
+	gap: 55px;
+	padding: 10px;
+	font-size: 23px;
+	width: 30%;
+	position: relative;
+	left: 0px;
+	bottom: -50px;
+	outline: 4px dashed #e193a0;
+	margin-top: 200px;
+	margin-bottom: 200px;
+}
+
+.croatiabook{
+	background-color: white;
+	width: 50%;
+	margin: 0 auto;
+	padding-top: 20px;
+	outline: 3px dashed #e193a0;
+	margin-bottom: 70px;
+}
+
+.coloringbook{
+	background-color: white;
+	width: 50%;
+	margin: 0 auto;
+	padding-top: 20px;
+	outline: 3px dashed #e193a0;
+	margin-bottom: 70px;
+}
+
+.psa{
+		background-color: white;
+	width: 50%;
+	margin: 0 auto;
+	padding-top: 20px;
+	outline: 3px dashed #e193a0;
+	margin-bottom: 70px;
+}
+
+.concertposter{
+			background-color: white;
+	width: 50%;
+	margin: 0 auto;
+	padding-top: 20px;
+	outline: 3px dashed #e193a0;
+	margin-bottom: 70px;
+}
+
+.toyposter{
+		background-color: white;
+	width: 50%;
+	margin: 0 auto;
+	padding-top: 20px;
+	outline: 3px dashed #e193a0;
+	margin-bottom: 70px;
+}
+
+.grandpa{
+			background-color: white;
+	width: 50%;
+	margin: 0 auto;
+	padding-top: 20px;
+	outline: 3px dashed #e193a0;
+	margin-bottom: 70px;
+}
+
+.toydesigner{
+  width: 700px;
+	height: 500px; 
+}
+
+.work2star{
+	width: 160px;
+	height: 122px;
+	position: absolute;
+	left: 350px;
+	bottom: 400px;
+}
+
+.workloop{
+	width: 200px;
+	height: 35px;
+	position: absolute;
+	left: 430px;
+	margin-top: 25px;
+}
+
+.workloop2{
+	width: 200px;
+	height: 35px;
+	position: absolute;
+	left: 810px;
+	bottom: 82px;
+}
+
+.moredotsposter{
+max-width: 3%;
+	position: absolute;
+	left: 580px;
+	margin-top: 35px;
+}
+
+
+
+
+
+
+.dotplaid{
+	max-width: 10%;
+	position: absolute;
+	left: 990px;
+	bottom: 330px;
+}
+
+.pinkmiscdots{
+	max-width: 3%;
+	position: absolute;
+	left: 600px;
+	margin-top: 35px;
+}
+
+.pinkdot{
+	max-width: 3%;
+	position: absolute;
+	left: 920px;
+	top: 220px;
+}
